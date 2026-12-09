@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"  _g_date="2026-12-09 08:56:03 +0800" >
+  <head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" /><title>在家两天</title><link rel="shortcut icon" type="image/x-icon" href="/logo.png" /><link rel="stylesheet" href="/assets/css/left.css" />
+  
+
+  <script>
+    setTimeout(() => {
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = '//no-style.kr7y.workers.dev/zeta.css?d22029ee24';
+      link.type = 'text/css';
+      document.head.appendChild(link);
+    }, 500);
+  </script>
+</head><body a="light">
+    <main class="page-content" aria-label="Content"><header><div class="sidebar">
+
+<div class="sidecontent">
+<div class="avatar-title">
+  <a href="/"  ><img src="/assets/image/avatar.png"  class="avatar"/> </a>
+
+  <a href="/" class="nav-title"  > L 记事本 </a>
+</div>
+
+
+
+<nav>
+  <ul class="navul">
+      <li class="navli curNav">
+
+      <a href="/" class="nav">日志</a></li>
+      <li class="navli">
+
+      <a href="/archive" class="nav">归档</a></li>
+      <li class="navli">
+
+      <a href="/tags" class="nav">标签</a></li>
+      <li class="navli">
+
+      <a href="/happylife" class="nav">HP</a></li>
+      <li class="navli">
+
+      <a href="/tags/%E8%A5%BF%E8%A5%BF%E5%92%8C%E7%93%9C%E7%93%9C" class="nav">XG</a></li>
+      <li class="navli">
+
+      <a href="/about" class="nav">关于</a></li></ul>
+</nav>
+
+
+</div>
+
+
+</div></header>
+<section class="rightsidecontent">
+<div class="w">
+    
+    
+<h2>在家两天</h2><time datetime="2022-05-21 08:42:07 +0800">2022/05/21 Sat</time> &nbsp; &nbsp;<a href="/tags/流水账.html" class="tag"><text><nobr>#流水账</nobr></text>&nbsp;</a><a href="/tags/秘.html" class="tag"><text><nobr>#秘</nobr></text>&nbsp;</a><article><style>
+.errPsw{
+    animation: shake 0.4s cubic-bezier(0.25, 1.5, 0.5, 1);
+    border:solid 2px #f0ada0;    
+    border-radius: 4px;
+}
+    @keyframes shake {
+        0% {
+        transform: translateX(0);
+    }
+    20% {
+        transform: translateX(-15px);
+    }
+    40% {
+        transform: translateX(10px);
+    }
+    60% {
+        transform: translateX(-7px);
+    }
+    80% {
+        transform: translateX(5px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+    }
+</style>
+
+
+<div id="encrypted">
+    <h3> 🔒 文章内容已经被加密:) </h3>
+   
+    <input style="width:100%; " type="password" id="passwordinput" placeholder="输入密码" autocomplete="off"></input>
+    <p>
+        <input type="button" value= "解密" id="DecryptBtn"/>
+        <input type="button" value= "清空密码缓存" id="ClearBtn1"/>
+    
+    </div>
+    
+    <div id="decrypted"  style = "display:none">
+        <p>
+        <div>
+           
+            <input type="button" value= "重新加密" id="EncryptBtn"/>
+
+            <input type="button" value= "清空密码缓存" id="ClearBtn2"/>
+           
+        </div>
+        <div id = 'decryptContent'>
+        </div>
+    </div>
+    <script>
+        var exports = exports || {} 
+    </script>
+    <script src="//cdn.jsdelivr.net/gh/vitock/jsdelivr@0.1.2/js/base64js.js"></script>
+    <script>
+        
+
+/*********** encrypt_page.js [1fd1f63dac]  ***********/
+
+function _InitEnc(e,t,n,c,o){!function(){const a=crypto.subtle,r=e,i=t.substring(3),d=base64js.decode(i);d.subarray(0,12),d.subarray(12);async function l(e,t,n){if(e.length<8)throw n&&(n.count=e.length),"err";let c=0
+;for(let t=0;t<4;t++)c|=(e[t]^e[t+4]^t)<<8*(3-t);if(n&&(n.count=c),e.length<c)return;let o=e.slice(4,20),r=e.slice(20,c);var i=await a.importKey("raw",t,{name:"AES-CTR"},!1,["decrypt"]),d={name:"AES-CTR",counter:o,length:64};try{
+let e=await a.decrypt(d,i,r);return new Uint8Array(e)}catch(e){throw e}}async function s(o,r){var i="";if(r)i=u();else{var d=e+o+e;i=await async function(e){var t=(new TextEncoder).encode(e),n=await a.importKey("raw",t,"PBKDF2",!1,["deriveBits"])
+;let c={name:"PBKDF2",hash:"SHA-256",iterations:12345,salt:(new TextEncoder).encode("this is a salt string 20221019")};return await a.deriveBits(c,n,256)}(d)}if(0!=i.length)try{let e=await async function(e){
+const t=c.split("."),o=t[0],a=t[1],r=base64js.decode(a),i=base64js.decode(n);let d=null,s=0,u=0;for(;s++<400&&!(u>=i.length);){let t=i.slice(u);try{let n={count:0},c=await l(t,e,n);if(u+=n.count,c){let e=await l(r,c)
+;if((new TextDecoder).decode(e)==o){d=c;break}}}catch(e){}}return d}(i);if(!e)throw"error psw";var s=await async function(e,t){const n=e,c=base64js.decode(n);return await l(c,t)}(t,e),m=(new TextDecoder).decode(s);y(i),
+document.getElementById("encrypted").style.display="none",document.getElementById("decrypted").style.display="block",document.getElementById("decryptContent").innerHTML=m;const o=window._after_dec_fun;o&&"function"==typeof o&&o(),
+setTimeout((function(){var e=document.createEvent("Event");e.initEvent("load",!0,!0);var t=document.createEvent("Event");t.initEvent("DOMContentLoaded",!0,!0),window.dispatchEvent(e),window.dispatchEvent(t)}),100)}catch(e){
+document.getElementById("passwordinput").classList.add("errPsw"),setTimeout((()=>{document.getElementById("passwordinput").classList.remove("errPsw")}),500)}}document.getElementById("DecryptBtn").onclick=function(){
+s(document.getElementById("passwordinput").value)},document.getElementById("EncryptBtn").onclick=function(){document.getElementById("encrypted").style.display="block",document.getElementById("decrypted").style.display="none",
+document.getElementById("decryptContent").innerHTML=":)",m();const e=window._after_enc_fun;e&&"function"==typeof e&&e()},document.getElementById("ClearBtn1").onclick=function(){localStorage.clear(),document.getElementById("passwordinput").value=""},
+document.getElementById("ClearBtn2").onclick=function(){localStorage.clear()};const u=o?function(){}:function(){var e=r,t=localStorage.getItem(e);return t?base64js.decode(t):null},y=o?function(e){}:function(e){
+var t=r,n=new Uint8Array(e),c=base64js.encode(n);return localStorage.setItem(t,c)},m=o?function(){}:function(){var e=r;localStorage.removeItem(e)};var w=u();w&&s(w,!0)}()}
+
+
+
+        /******************************************************************/
+        
+
+        
+        const contentEnc = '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';
+        const keyData  = 'Qol54UKIe9aSDCQF1v2QLz0sROswkE6WcATe+VhtHkuZKXSIciAN9KuGgdfIhIY3yHOOOg==';
+        const TestData = '25XSeLd8epHIvSfxjUKhcdjnIB3L08HBJLOGCLqEvO/L5DgXW7aja6wesXKKAGkQP3qVcsL42yu8GADIKv+y.MQ3FrjEMx8UEHDr0D/VK2woA63/6j5wZTRA3H0f1/8raK9E6KMCH9oorFYhi8+x16HyaRUJiB/VQn9tPBgSmBi+O389oQwlHmcDzBMcQ7ypkBz60znrHbAkESie8rF+TnqiWfc5mKPI='
+        const preFix = '1014d63b3a2022013563f032cdf6bba2c';
+        const forbid_cache_password = false;
+
+        _InitEnc(preFix,contentEnc,keyData,TestData,forbid_cache_password)
+    </script>
+    </article>
+
+<footer class="footer">
+      <p> Powered by <a href="https://jekyllrb.com/">Jekyll</a> & <a href="https://github.com/vitock/jekyll-zeta">Jekyll-zeta</a>
+     </p>
+    </footer></div>
+</section></main></body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"  _g_date="2026-12-09 08:56:03 +0800" >
+  <head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" /><title>两只乌龟</title><link rel="shortcut icon" type="image/x-icon" href="/logo.png" /><link rel="stylesheet" href="/assets/css/left.css" />
+  
+
+  <script>
+    setTimeout(() => {
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = '//no-style.kr7y.workers.dev/zeta.css?552bc7ae6b';
+      link.type = 'text/css';
+      document.head.appendChild(link);
+    }, 500);
+  </script>
+</head><body a="light">
+    <main class="page-content" aria-label="Content"><header><div class="sidebar">
+
+<div class="sidecontent">
+<div class="avatar-title">
+  <a href="/"  ><img src="/assets/image/avatar.png"  class="avatar"/> </a>
+
+  <a href="/" class="nav-title"  > L 记事本 </a>
+</div>
+
+
+
+<nav>
+  <ul class="navul">
+      <li class="navli curNav">
+
+      <a href="/" class="nav">日志</a></li>
+      <li class="navli">
+
+      <a href="/archive" class="nav">归档</a></li>
+      <li class="navli">
+
+      <a href="/tags" class="nav">标签</a></li>
+      <li class="navli">
+
+      <a href="/happylife" class="nav">HP</a></li>
+      <li class="navli">
+
+      <a href="/tags/%E8%A5%BF%E8%A5%BF%E5%92%8C%E7%93%9C%E7%93%9C" class="nav">XG</a></li>
+      <li class="navli">
+
+      <a href="/about" class="nav">关于</a></li></ul>
+</nav>
+
+
+</div>
+
+
+</div></header>
+<section class="rightsidecontent">
+<div class="w">
+    
+    
+<h2>两只乌龟</h2><time datetime="2022-10-31 10:33:33 +0800">2022/10/31 Mon</time> &nbsp; &nbsp;<a href="/tags/日常.html" class="tag"><text><nobr>#日常</nobr></text>&nbsp;</a><a href="/tags/西西和瓜瓜.html" class="tag"><text><nobr>#西西和瓜瓜</nobr></text>&nbsp;</a><a href="/tags/私.html" class="tag"><text><nobr>#私</nobr></text>&nbsp;</a><article><style>
+.errPsw{
+    animation: shake 0.4s cubic-bezier(0.25, 1.5, 0.5, 1);
+    border:solid 2px #f0ada0;    
+    border-radius: 4px;
+}
+    @keyframes shake {
+        0% {
+        transform: translateX(0);
+    }
+    20% {
+        transform: translateX(-15px);
+    }
+    40% {
+        transform: translateX(10px);
+    }
+    60% {
+        transform: translateX(-7px);
+    }
+    80% {
+        transform: translateX(5px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+    }
+</style>
+
+
+<div id="encrypted">
+    <h3> 🔒 文章内容已经被加密:) </h3>
+   
+    <input style="width:100%; " type="password" id="passwordinput" placeholder="输入密码" autocomplete="off"></input>
+    <p>
+        <input type="button" value= "解密" id="DecryptBtn"/>
+        <input type="button" value= "清空密码缓存" id="ClearBtn1"/>
+    
+    </div>
+    
+    <div id="decrypted"  style = "display:none">
+        <p>
+        <div>
+           
+            <input type="button" value= "重新加密" id="EncryptBtn"/>
+
+            <input type="button" value= "清空密码缓存" id="ClearBtn2"/>
+           
+        </div>
+        <div id = 'decryptContent'>
+        </div>
+    </div>
+    <script>
+        var exports = exports || {} 
+    </script>
+    <script src="//cdn.jsdelivr.net/gh/vitock/jsdelivr@0.1.2/js/base64js.js"></script>
+    <script>
+        
+
+/*********** encrypt_page.js [1fd1f63dac]  ***********/
+
+function _InitEnc(e,t,n,c,o){!function(){const a=crypto.subtle,r=e,i=t.substring(3),d=base64js.decode(i);d.subarray(0,12),d.subarray(12);async function l(e,t,n){if(e.length<8)throw n&&(n.count=e.length),"err";let c=0
+;for(let t=0;t<4;t++)c|=(e[t]^e[t+4]^t)<<8*(3-t);if(n&&(n.count=c),e.length<c)return;let o=e.slice(4,20),r=e.slice(20,c);var i=await a.importKey("raw",t,{name:"AES-CTR"},!1,["decrypt"]),d={name:"AES-CTR",counter:o,length:64};try{
+let e=await a.decrypt(d,i,r);return new Uint8Array(e)}catch(e){throw e}}async function s(o,r){var i="";if(r)i=u();else{var d=e+o+e;i=await async function(e){var t=(new TextEncoder).encode(e),n=await a.importKey("raw",t,"PBKDF2",!1,["deriveBits"])
+;let c={name:"PBKDF2",hash:"SHA-256",iterations:12345,salt:(new TextEncoder).encode("this is a salt string 20221019")};return await a.deriveBits(c,n,256)}(d)}if(0!=i.length)try{let e=await async function(e){
+const t=c.split("."),o=t[0],a=t[1],r=base64js.decode(a),i=base64js.decode(n);let d=null,s=0,u=0;for(;s++<400&&!(u>=i.length);){let t=i.slice(u);try{let n={count:0},c=await l(t,e,n);if(u+=n.count,c){let e=await l(r,c)
+;if((new TextDecoder).decode(e)==o){d=c;break}}}catch(e){}}return d}(i);if(!e)throw"error psw";var s=await async function(e,t){const n=e,c=base64js.decode(n);return await l(c,t)}(t,e),m=(new TextDecoder).decode(s);y(i),
+document.getElementById("encrypted").style.display="none",document.getElementById("decrypted").style.display="block",document.getElementById("decryptContent").innerHTML=m;const o=window._after_dec_fun;o&&"function"==typeof o&&o(),
+setTimeout((function(){var e=document.createEvent("Event");e.initEvent("load",!0,!0);var t=document.createEvent("Event");t.initEvent("DOMContentLoaded",!0,!0),window.dispatchEvent(e),window.dispatchEvent(t)}),100)}catch(e){
+document.getElementById("passwordinput").classList.add("errPsw"),setTimeout((()=>{document.getElementById("passwordinput").classList.remove("errPsw")}),500)}}document.getElementById("DecryptBtn").onclick=function(){
+s(document.getElementById("passwordinput").value)},document.getElementById("EncryptBtn").onclick=function(){document.getElementById("encrypted").style.display="block",document.getElementById("decrypted").style.display="none",
+document.getElementById("decryptContent").innerHTML=":)",m();const e=window._after_enc_fun;e&&"function"==typeof e&&e()},document.getElementById("ClearBtn1").onclick=function(){localStorage.clear(),document.getElementById("passwordinput").value=""},
+document.getElementById("ClearBtn2").onclick=function(){localStorage.clear()};const u=o?function(){}:function(){var e=r,t=localStorage.getItem(e);return t?base64js.decode(t):null},y=o?function(e){}:function(e){
+var t=r,n=new Uint8Array(e),c=base64js.encode(n);return localStorage.setItem(t,c)},m=o?function(){}:function(){var e=r;localStorage.removeItem(e)};var w=u();w&&s(w,!0)}()}
+
+
+
+        /******************************************************************/
+        
+
+        
+        const contentEnc = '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';
+        const keyData  = 'ojvA9aI6wsLRuG14MPPfilCNv4j13qwQYjRqihOxREr1whEYUgeTyYWeladSzpdDy0AcP4MFKn6DBChJQzXTZ1SLzhXzz8wbBpmiTjYaAQ29VS9nmAJj/8Ad69onxOTs8oiy6XLStdI=';
+        const TestData = 'yaosx+CKMMFXUuU7uDymh7HjzqTdBPmxRBQAbIC9PG8YUy9XO8Ywu4JiCf2/DjIhifxQY5GbzgwgzZry6Yhz.AXA4QAFxOiuJp4iDieBwpiJL0KHglB2nBpYR1oOsxrrVDIJY8x0QpGBBGlHlPN3HvLDWtUPMyxODVtrUx6I2OUUDD3685u9wnuln6p2rA33/0F31UbejiJpsYXWJHElfFsZFVs5kxes='
+        const preFix = 'df0e728f36ba4360595a0f31870907825';
+        const forbid_cache_password = false;
+
+        _InitEnc(preFix,contentEnc,keyData,TestData,forbid_cache_password)
+    </script>
+    </article>
+
+<footer class="footer">
+      <p> Powered by <a href="https://jekyllrb.com/">Jekyll</a> & <a href="https://github.com/vitock/jekyll-zeta">Jekyll-zeta</a>
+     </p>
+    </footer></div>
+</section></main></body>
+</html>
